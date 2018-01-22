@@ -11,6 +11,7 @@ This procedure creates are huge number of forks, if someone just wants to add th
 Camera Sensor Database is used e.g. in [Regard3D](http://www.regard3d.org/). Additional Information about Camera Sensor Size can be found at https://newatlas.com/camera-sensor-size-guide/26684/
 
 # Missing Camera Sensor Width Data 
+The following list contains all missing camera models with their Sensor Width in mm. Please feel free to add new camera models in the Wiki. They can be updated by one the next pull requests or just by copy and paste into your downloaded `CameraSensorSizeDatabase`.
 ```
   CameraMaker;CameraModel;SensorWidth(mm)
 ```
