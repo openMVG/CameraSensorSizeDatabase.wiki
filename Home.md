@@ -14,6 +14,23 @@ Camera Sensor Database is used e.g. in [Regard3D](http://www.regard3d.org/). Add
 The following list contains all missing camera models with their Sensor Width in mm. Please feel free to add new camera models in the Wiki. They can be updated by one the next pull requests or just by copy and paste into your downloaded `CameraSensorSizeDatabase`.
 ```
   CameraMaker;CameraModel;SensorWidth(mm)
+Samsung;Samsung Galaxy S7;5.75
+Samsung;Samsung Galaxy Note FE;5.75
+Samsung;Samsung Galaxy S7 Edge;5.75
+Samsung;Samsung Galaxy S7 Active;5.75
+ZTE;ZTE AXON 7 A2017G;5.54
+ZTE;Axon Secret 7;5.54
+ZTE;Axon Secret 7 A2017;5.54
+ZTE;Axon Secret 7 A2017G;5.54
+ZTE;Axon Secret 7 A2017U;5.54
+Asus; Asus Zen Pad 3s 10;5.54
+Panasonic;Panasonic Lumix DC-TZ91;6.16
+Panasonic;Panasonic Lumix DC-TZ90;6.16
+Panasonic;Panasonic Lumix DC-TZ92;6.16
+Panasonic;Panasonic Lumix DC-TZ93;6.16
+Panasonic;Panasonic Lumix DC-ZS70;6.16
+Meizu;m1 note;4.65
+YUNEEC;CGO3+ 3.2.34(E);6.16
 ```
 
 # Integrated in Pull Request
